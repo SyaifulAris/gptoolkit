@@ -1,0 +1,12 @@
+html{color-scheme:light}body{overflow-x:clip}
+input:not([type=radio]):not([type=checkbox]),select,textarea{font-size:16px!important;max-width:100%}
+button{min-height:44px}.load-btn-container{display:none}.info-grid .input-field{flex:0 0 auto}
+.ok{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;white-space:nowrap}.ok input{pointer-events:auto!important;width:24px!important;height:24px}
+.score-badge:has(.ok){width:auto!important;background:none!important}
+#gptoast{position:fixed;left:16px;right:16px;bottom:20px;z-index:99;background:#1c1917;color:#fff;padding:14px 16px;border-radius:12px;font:600 15px/1.4 system-ui;max-width:480px;margin:auto}
+#gprep{position:fixed;inset:0;z-index:98;background:#fff;color:#111;overflow:auto;padding:0 0 40px}
+#gprep nav{position:sticky;top:0;background:#fff;display:flex;gap:8px;padding:10px 16px;border-bottom:1px solid #ccc;z-index:1}
+#gprep nav button{border:1px solid #063b45;background:#fff;color:#063b45;border-radius:10px;padding:0 16px;font:600 15px system-ui}
+#gprep nav button:first-child{background:#063b45;color:#fff}
+#gprep>div{padding:16px;max-width:900px;margin:auto;overflow-x:auto}
+@media print{body:has(#gprep)>*:not(#gprep){display:none!important}#gprep{position:static!important;overflow:visible!important}#gprep nav,#gptoast{display:none!important}}
